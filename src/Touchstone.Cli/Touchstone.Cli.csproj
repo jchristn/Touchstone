@@ -5,6 +5,9 @@
     <IsAotCompatible>true</IsAotCompatible>
     <Description>Console test runner for Touchstone. Tabular console output, command-line filtering, JSON results (schema 1.0, included in the package), offline HTML reports, and stable exit codes.</Description>
     <PackageTags>testing;test-runner;console;cli</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
   </PropertyGroup>
 
   <ItemGroup>

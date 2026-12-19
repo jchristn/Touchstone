@@ -4,6 +4,9 @@
     <TouchstoneShipping>true</TouchstoneShipping>
     <Description>Runner-agnostic test descriptor framework for .NET. Includes Touchstone.Core and Touchstone.Cli. Add the adapter for your test framework separately: Touchstone.Xunit2Adapter, Touchstone.Xunit3Adapter, Touchstone.NunitAdapter, or Touchstone.MstestAdapter.</Description>
     <PackageTags>testing;test-framework;test-runner;descriptors;bdd;console</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
   </PropertyGroup>
 
   <ItemGroup>

@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.1.1] - 2026-12-19
+
+A packaging release. No code changed since 1.1.0.
+
+### Fixed
+
+- The packages carry Source Link information, so a debugger can step from an application into Touchstone's source on GitHub.
+- The four adapters were published as 1.1.1 on 2026-11-18 without Touchstone.Core 1.1.1, which they need, so restoring them failed with NU1102. Touchstone.Core, Touchstone.Cli, and the Touchstone metapackage 1.1.1 were published on 2026-12-19. Nothing has to change in projects that already reference the 1.1.1 adapters.
+
 ## [v1.1.0] - 2026-11-05
 
 A minor release. Every change is additive, and the defaults keep the 1.0 behavior.

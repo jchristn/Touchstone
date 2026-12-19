@@ -5,6 +5,9 @@
     <IsAotCompatible>true</IsAotCompatible>
     <Description>Runner-agnostic test descriptor model for .NET. Define test cases and suites once, execute them through any runner.</Description>
     <PackageTags>testing;test-framework;test-runner;descriptors</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
   </PropertyGroup>
 
   <ItemGroup>

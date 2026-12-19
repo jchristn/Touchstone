@@ -4,7 +4,7 @@
 
 Runner-agnostic test descriptor framework for .NET.
 
-v1.1.0
+v1.1.1
 
 ## What is Touchstone?
 
